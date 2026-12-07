@@ -1,4 +1,4 @@
-FROM ghcr.io/pnpm/pnpm:12.25.1 AS pnpm
+FROM ghcr.io/pnpm/pnpm:12.26.0 AS pnpm
 
 FROM node:26-slim AS base
 
