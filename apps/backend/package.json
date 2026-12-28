@@ -16,13 +16,13 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1166.0",
-    "@aws-sdk/s3-request-presigner": "^3.1166.0",
+    "@aws-sdk/client-s3": "^3.1194.0",
+    "@aws-sdk/s3-request-presigner": "^3.1194.0",
     "@hono/node-server": "^1.13.8",
-    "@hono/swagger-ui": "^0.6.2",
-    "@hono/zod-openapi": "^1.6.3",
+    "@hono/swagger-ui": "^0.6.5",
+    "@hono/zod-openapi": "^1.6.5",
     "@sendgrid/mail": "^8.1.5",
-    "better-auth": "^1.7.20",
+    "better-auth": "^1.7.32",
     "drizzle-orm": "^0.45.4",
     "hono": "^4.13.18",
     "nodemailer": "^8.0.5",
